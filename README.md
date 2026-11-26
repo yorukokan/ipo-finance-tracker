@@ -1,633 +1,285 @@
 <div align="center">
 
-# 💰 IPO Finance Tracker
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,45:059669,80:10B981,100:34D399&height=210&section=header&text=IPO%20Finance%20Tracker&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20IPO%20Investment%20%E2%80%A2%20Cash%20Flow%20%E2%80%A2%20Profit-Share%20Platform&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="IPO Finance Tracker Banner" />
 
-### Halka Arz Yatırım ve Finans Takip Sistemi
+<br/>
 
-Kullanıcıların halka arz yatırımlarını, yatırım hesaplarını,  
-nakit hareketlerini, alım-satım işlemlerini ve kâr paylaşımını  
-tek bir platform üzerinden takip edebilmesini sağlayan modern web uygulaması.
+<!-- Typing Animation -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=10B981&center=true&vCenter=true&width=780&lines=Next.js+16+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Supabase+Full-Stack+App;Role-Based+IPO+Tracking%2C+Cash+Ledger+and+Profit+Sharing;Halka+Arz+Ba%C5%9Fvuru%2C+SS+Kontrol%C3%BC+ve+K%C3%A2r+Payla%C5%9F%C4%B1m+Sistemi;Live+on+Vercel+%E2%86%92+arz-finans-takip.vercel.app" alt="Typing SVG" />
 
-<br>
+<br/><br/>
 
-<a href="https://arz-finans-takip.vercel.app/">
-  <img src="https://img.shields.io/badge/🌐_Canlı_Uygulama-arz--finans--takip.vercel.app-000000?style=for-the-badge" alt="Live App">
-</a>
-
-<a href="https://github.com/yorukokan/ipo-finance-tracker">
-  <img src="https://img.shields.io/badge/GitHub-Kaynak_Kod-181717?style=for-the-badge&logo=github" alt="GitHub">
-</a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Next.js-16.2.10-000000?style=flat-square&logo=next.js" alt="Next.js">
-<img src="https://img.shields.io/badge/React-19.2.4-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
-<img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-<img src="https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
-<img src="https://img.shields.io/badge/Vercel-Deployed-000000?style=flat-square&logo=vercel" alt="Vercel">
+<!-- Quick Action Pills -->
+<p>
+  <a href="https://arz-finans-takip.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Demo-arz--finans--takip.vercel.app-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B0F19" alt="Live Demo" />
+  </a>
+  <a href="#-tech-stack--teknoloji-yığını">
+    <img src="https://img.shields.io/badge/Stack-Next.js_16_%C2%B7_Supabase-059669?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=0B0F19" alt="Next.js 16 & Supabase" />
+  </a>
+  <a href="https://github.com/yorukokan" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-yorukokan-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0F19" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/okanyoruk" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-okanyoruk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0F19" alt="LinkedIn" />
+  </a>
+  <a href="mailto:okanyoruk.tr@gmail.com">
+    <img src="https://img.shields.io/badge/Email-okanyoruk.tr@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0F19" alt="Email" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-## 📌 Proje Hakkında
+## 🎯 Overview · Proje Özeti
 
-**IPO Finance Tracker**, halka arz yatırımlarının düzenli ve merkezi bir şekilde takip edilmesi amacıyla geliştirilmiş full-stack bir web uygulamasıdır.
-
-Sistem; kullanıcı bazlı yatırım kayıtlarını, halka arz başvurularını, tahsis edilen lotları, alış ve satış işlemlerini, nakit hareketlerini ve kâr paylaşımını yönetmek için tasarlanmıştır.
-
-Uygulamada iki temel kullanıcı rolü bulunmaktadır:
-
-| Rol | Açıklama |
-|---|---|
-| 👤 **Kullanıcı** | Kendi yatırım hesaplarını, halka arz yatırımlarını ve finansal hareketlerini görüntüler. |
-| 🛠️ **Yönetici** | Kullanıcıları, halka arzları, yatırımları ve nakit hareketlerini merkezi olarak yönetir. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🇬🇧 English</h3>
+      <p>
+        <b>IPO Finance Tracker</b> (<i>Arz Finans Takip</i>) is a full-stack web application built with <b>Next.js 16 App Router</b>, <b>React 19</b>, <b>TypeScript</b>, <b>Tailwind CSS v4</b>, and <b>Supabase</b> to centralize multi-user IPO (Initial Public Offering) financing workflows.
+      </p>
+      <p>
+        It separates <b>Admin</b> and <b>User</b> roles to track bank/brokerage accounts, IPO applications, allocated lots, sale entries, mandatory screenshot proofs (application, portfolio, sale, and repayment receipts), cash transfers, and per-user profit-share calculations in a single dashboard.
+      </p>
+      <p>
+        🌐 <b>Live App:</b> <a href="https://arz-finans-takip.vercel.app">arz-finans-takip.vercel.app</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🇹🇷 Türkçe</h3>
+      <p>
+        <b>IPO Finance Tracker</b> (<i>Arz Finans Takip</i>), çok kullanıcılı halka arz finansman süreçlerini tek bir panelde toplamak için <b>Next.js 16 App Router</b>, <b>React 19</b>, <b>TypeScript</b>, <b>Tailwind CSS v4</b> ve <b>Supabase</b> ile geliştirilmiş full-stack bir web uygulamasıdır.
+      </p>
+      <p>
+        <b>Yönetici (Admin)</b> ve <b>Kullanıcı (User)</b> rollerini ayırarak banka/aracı kurum hesaplarını, halka arz başvurularını, tahsis edilen lotları, satış kayıtlarını, zorunlu ekran görüntüsü kanıtlarını (başvuru, portföy, satış ve geri ödeme dekontları), para transferlerini ve kullanıcı bazlı kâr paylaşımını merkezi olarak takip eder.
+      </p>
+      <p>
+        🌐 <b>Canlı Uygulama:</b> <a href="https://arz-finans-takip.vercel.app">arz-finans-takip.vercel.app</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🚀 Canlı Demo
+## ✨ Key Features · Öne Çıkan Özellikler
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔐 Role-Based Auth &amp; Hub · Rol Bazlı Giriş ve Merkez</h4>
+      <b>EN:</b> Email/password login and registration via Supabase Auth with automatic profile lookup (<code>admin</code> / <code>user</code>) and tailored quick-access dashboards.<br/>
+      <b>TR:</b> Supabase Auth ile e-posta/şifre girişi ve kayıt, otomatik profil/rol kontrolü (<code>admin</code> / <code>user</code>) ve role özel hızlı erişim merkezi.<br/><br/>
+      <code>app/page.tsx</code> · <code>lib/supabase.ts</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>👤 User Operations Portal · Kullanıcı İşlem Ekranı</h4>
+      <b>EN:</b> Create applications for open IPOs, update allocated lots and sale prices, upload JPG/PNG/WebP screenshots (up to 8 MB), and submit repayment receipts.<br/>
+      <b>TR:</b> Açık halka arzlara başvuru oluşturma, tahsis edilen lot ve satış bilgisi girme, 8 MB'a kadar JPG/PNG/WebP SS yükleme ve geri ödeme dekontu bildirme.<br/><br/>
+      <code>app/my/page.tsx</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛠️ Users, Accounts &amp; Profit Share · Kullanıcı ve Hesap Yönetimi</h4>
+      <b>EN:</b> Manage registered users, assign custom <code>profit_share_rate</code> percentages (0–100%), and register bank/brokerage accounts per user.<br/>
+      <b>TR:</b> Kayıtlı kullanıcıları listeleme, kullanıcı bazlı kâr payı oranı (<code>profit_share_rate</code>) belirleme ve banka/aracı kurum hesabı tanımlama.<br/><br/>
+      <code>app/admin/page.tsx</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📈 IPO Lifecycle Management · Halka Arz Yönetimi</h4>
+      <b>EN:</b> Create and edit IPO offerings with stock codes, application date windows, offering prices, and status transitions (<code>upcoming</code>, <code>open</code>, <code>closed</code>, <code>listed</code>, <code>cancelled</code>).<br/>
+      <b>TR:</b> Şirket adı, borsa kodu, başvuru tarih aralığı, arz fiyatı ve durum geçişleriyle halka arz oluşturma ve düzenleme.<br/><br/>
+      <code>app/admin/offerings/page.tsx</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📋 Master Ledger &amp; SS Audit · Genel Tablo ve Belge Kontrolü</h4>
+      <b>EN:</b> Filter all investments by user, IPO, status, sale state, or missing documents; inspect uploaded screenshots and manage investment states.<br/>
+      <b>TR:</b> Tüm yatırımları kullanıcı, halka arz, durum, satış durumu ve eksik belgeye göre filtreleme; yüklenen SS'leri inceleme ve kayıt yönetimi.<br/><br/>
+      <code>app/admin/table/page.tsx</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>💸 Cash Flow Ledger · Para Hareketleri</h4>
+      <b>EN:</b> Track <code>admin_to_user</code> and <code>user_to_admin</code> transfers, calculate per-account net outside cash, and preview repayment receipts.<br/>
+      <b>TR:</b> <code>admin_to_user</code> ve <code>user_to_admin</code> transferlerini kaydetme, hesap bazında dışarıdaki net bakiyeyi hesaplama ve dekont önizleme.<br/><br/>
+      <code>app/admin/cash/page.tsx</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📊 Per-IPO Summary · Halka Arz Özeti</h4>
+      <b>EN:</b> Aggregated totals per offering: investment count, unique accounts, lots, cost, sales, gross profit, admin/user shares, and missing SS counters.<br/>
+      <b>TR:</b> Her halka arz için toplam işlem, tekil hesap, lot, maliyet, satış, brüt kâr, admin/kullanıcı payı ve eksik SS sayıları.<br/><br/>
+      <code>app/admin/offerings-summary/page.tsx</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏠 Executive Overview · Yönetici Genel Bakış</h4>
+      <b>EN:</b> System-wide KPI cards covering active/sold/closed investments, missing screenshots, total profit split, cash sent/returned, and open IPOs.<br/>
+      <b>TR:</b> Aktif/satılan/kapalı işlemler, eksik ekran görüntüleri, toplam kâr dağılımı, nakit akışı ve açık halka arzlar için özet KPI ekranı.<br/><br/>
+      <code>app/admin/overview/page.tsx</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ Architecture · Mimari
+
+```text
+┌────────────────────────────────────────────────────────────────────────────┐
+│                        Next.js 16 App Router (Client UI)                   │
+│                                                                            │
+│   / (app/page.tsx) ──── Auth (Login / Register) & Role-Based Hub           │
+│         │                                                                  │
+│         ├──► User Role ──► /my (app/my/page.tsx)                           │
+│         │                    • IPO Applications & Lot/Sale Updates         │
+│         │                    • Screenshot Uploads (SS & Repayment Receipt) │
+│         │                                                                  │
+│         └──► Admin Role ─► /admin                  (Users & Accounts)      │
+│                            /admin/offerings        (IPO CRUD & Status)     │
+│                            /admin/table            (Master Ledger & Audit) │
+│                            /admin/cash             (Cash Flow & Receipts)  │
+│                            /admin/offerings-summary(Per-IPO Aggregates)    │
+│                            /admin/overview         (Executive KPIs)        │
+└────────────────────────────────────┬───────────────────────────────────────┘
+                                     │
+                             lib/supabase.ts
+                     (@supabase/supabase-js client)
+                                     │
+         ┌───────────────────────────┼───────────────────────────┐
+         ▼                           ▼                           ▼
+┌─────────────────┐      ┌───────────────────────┐      ┌─────────────────┐
+│  Supabase Auth  │      │  Supabase PostgreSQL  │      │Supabase Storage │
+│                 │      │                       │      │                 │
+│ • Email/Pass    │      │ • profiles            │      │ Bucket:         │
+│ • Session State │      │ • accounts            │      │   documents     │
+│                 │      │ • offerings           │      │                 │
+│                 │      │ • investments         │      │ • application_ss│
+│                 │      │ • cash_transactions   │      │ • portfolio_ss  │
+│                 │      │ • documents           │      │ • sale_ss       │
+│                 │      │                       │      │ • repayment_    │
+│                 │      │                       │      │   receipt       │
+└─────────────────┘      └───────────────────────┘      └─────────────────┘
+```
+
+---
+
+## 🛠️ Tech Stack · Teknoloji Yığını
 
 <div align="center">
 
-### 🌐 Uygulamayı İncele
+<p>
+  <img src="https://img.shields.io/badge/Next.js-16.2.10-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=0D1117" alt="Next.js 16.2.10" />
+  <img src="https://img.shields.io/badge/React-19.2.4-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=0D1117" alt="React 19.2.4" />
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0D1117" alt="TypeScript 5" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=0D1117" alt="Tailwind CSS 4" />
+</p>
 
-<a href="https://arz-finans-takip.vercel.app/">
-  <img src="https://img.shields.io/badge/Uygulamaya_Git-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Application">
-</a>
-
-</div>
-
----
-
-## ✨ Temel Özellikler
-
-### 🔐 Kimlik Doğrulama
-
-- Kullanıcı giriş sistemi
-- Supabase Authentication
-- Kullanıcı ve yönetici rolleri
-- Yetkilendirilmiş sayfa erişimi
-- Kullanıcıya özel yatırım verileri
-
-### 📈 Halka Arz Yönetimi
-
-- Halka arz oluşturma
-- Halka arz bilgilerini düzenleme
-- Başvuru takibi
-- Tahsis edilen lotların yönetimi
-- Alış fiyatlarının takibi
-- Satış işlemlerinin kaydı
-- Halka arz bazlı özetler
-
-### 💳 Yatırım Hesapları
-
-Kullanıcıların farklı banka veya yatırım hesapları sistem içerisinde ayrı ayrı takip edilebilir.
-
-Takip edilebilen bilgiler:
-
-- Hesap adı
-- Hesap sahibi
-- Hesap bakiyesi
-- Para girişleri
-- Para çıkışları
-- Yatırım hareketleri
-
-### 💰 Nakit Akışı
-
-Sistemde gerçekleşen para hareketleri merkezi olarak takip edilebilir.
-
-Örneğin:
-
-- Kullanıcıya para gönderme
-- Kullanıcıdan para alma
-- Halka arz için gönderilen para
-- Satış sonrası oluşan nakit
-- Kullanıcıya geri ödeme
-- Kalan nakit
-
-### 📊 Kâr / Zarar Takibi
-
-Her yatırım için finansal sonuçlar hesaplanabilir.
-
-Takip edilen temel değerler:
-
-- Toplam maliyet
-- Alış tutarı
-- Satış tutarı
-- Kâr / zarar
-- Kârlılık yüzdesi
-- Kullanıcı payı
-- Geri ödenecek tutar
-- Kalan nakit
-
-### 🤝 Kullanıcı Bazlı Kâr Paylaşımı
-
-Sistem kullanıcı bazında farklı kâr paylaşım oranlarının uygulanmasına olanak sağlar.
-
-Örneğin:
-
-> Yatırım kârı → %20 kullanıcı payı → kalan tutar sistem tarafından takip edilir.
-
-Varsayılan kâr paylaşım oranı sistem içerisinde yönetilebilir.
-
-### 🛠️ Yönetici Paneli
-
-Yönetici paneli üzerinden:
-
-- Kullanıcılar
-- Yatırım hesapları
-- Halka arzlar
-- Yatırımlar
-- Başvurular
-- Nakit hareketleri
-- Satış işlemleri
-- Özet finansal veriler
-
-merkezi olarak yönetilebilir.
-
----
-
-## 🧩 Sistem Mimarisi
-
-<div align="center">
-
-<pre>
-┌───────────────────────────────┐
-│          Kullanıcı            │
-│                               │
-│  • Giriş                      │
-│  • Yatırımlar                 │
-│  • Halka Arzlar               │
-│  • Portföy                    │
-│  • Finansal Hareketler        │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│          Next.js              │
-│                               │
-│  App Router + React + TS      │
-│                               │
-│  • User Panel                 │
-│  • Admin Panel                │
-│  • API / Server Logic         │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│           Supabase            │
-│                               │
-│  • Authentication             │
-│  • PostgreSQL                 │
-│  • Database                   │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│            Vercel             │
-│                               │
-│       Production Deploy       │
-└───────────────────────────────┘
-</pre>
+<p>
+  <img src="https://img.shields.io/badge/Supabase-2.110.1-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white&labelColor=0D1117" alt="Supabase" />
+  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0D1117" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/ESLint-9-4B32C3?style=for-the-badge&logo=eslint&logoColor=white&labelColor=0D1117" alt="ESLint 9" />
+  <img src="https://img.shields.io/badge/Vercel-Production-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Vercel" />
+</p>
 
 </div>
 
 ---
 
-## 🗄️ Veritabanı Yapısı
+## 📂 Project Structure · Proje Yapısı
 
-Uygulamanın temel veri modeli PostgreSQL üzerinde oluşturulmuştur.
-
-### Ana Tablolar
-
-| Tablo | Açıklama |
-|---|---|
-| `profiles` | Kullanıcı bilgileri ve roller |
-| `investment_accounts` | Kullanıcıların yatırım / banka hesapları |
-| `offerings` | Halka arz bilgileri |
-| `investments` | Kullanıcıların halka arz yatırımları |
-
-### İlişkisel Yapı
-
-<pre>
-profiles
-   │
-   ├──────────────► investment_accounts
-   │
-   └──────────────► investments
-                         │
-                         ▼
-                     offerings
-</pre>
-
-Bu yapı sayesinde kullanıcı, yatırım hesabı, halka arz ve yatırım kayıtları arasında ilişkisel veri yönetimi sağlanmaktadır.
-
----
-
-## 👤 Kullanıcı Akışı
-
-<pre>
-Giriş
-  │
-  ▼
-Kullanıcı Paneli
-  │
-  ├──► Yatırım Hesapları
-  │
-  ├──► Halka Arzlar
-  │       │
-  │       ├──► Başvuru
-  │       └──► Tahsis Edilen Lot
-  │
-  ├──► Portföy
-  │
-  └──► Finansal Hareketler
-          │
-          ├──► Para Girişi
-          ├──► Para Çıkışı
-          ├──► Satış
-          └──► Geri Ödeme
-</pre>
-
----
-
-## 🛠️ Yönetici Akışı
-
-<pre>
-Admin Girişi
-     │
-     ▼
-Yönetim Paneli
-     │
-     ├──► Kullanıcı Yönetimi
-     │
-     ├──► Yatırım Hesapları
-     │
-     ├──► Halka Arz Yönetimi
-     │
-     ├──► Başvuru Yönetimi
-     │
-     ├──► Nakit Yönetimi
-     │
-     ├──► Yatırım Tablosu
-     │
-     ├──► Halka Arz Özetleri
-     │
-     └──► Genel Bakış
-</pre>
-
----
-
-## 🧑‍💻 Teknolojiler
-
-### Frontend
-
-- **Next.js 16.2.10**
-- **React 19.2.4**
-- **TypeScript**
-- **Tailwind CSS 4**
-- **Next.js App Router**
-
-### Backend / Database
-
-- **Supabase**
-- **PostgreSQL**
-- **Supabase Authentication**
-
-### Deployment
-
-- **Vercel**
-
-### Development
-
-- **Git**
-- **GitHub**
-- **VS Code**
-
----
-
-## 📂 Proje Yapısı
-
-<pre>
+```text
 ipo-finance-tracker/
-│
 ├── app/
 │   ├── admin/
 │   │   ├── cash/
+│   │   │   └── page.tsx              # Cash flow ledger (admin_to_user / user_to_admin) & receipt preview
 │   │   ├── offerings/
+│   │   │   └── page.tsx              # IPO offering creation, editing & lifecycle status
 │   │   ├── offerings-summary/
+│   │   │   └── page.tsx              # Per-IPO aggregated profit, cost, lots & missing SS report
 │   │   ├── overview/
-│   │   └── table/
-│   │
+│   │   │   └── page.tsx              # Executive KPI dashboard across all modules
+│   │   ├── table/
+│   │   │   └── page.tsx              # Master investment ledger with multi-criteria filters & SS audit
+│   │   └── page.tsx                  # User management, profit_share_rate & bank account assignment
 │   ├── my/
-│   │
-│   ├── page.tsx
-│   └── ...
-│
+│   │   └── page.tsx                  # User portal: IPO applications, lot/sale entry, SS & receipt uploads
+│   ├── globals.css                   # Tailwind CSS v4 entry & theme tokens
+│   ├── layout.tsx                    # Root layout (Geist & Geist Mono fonts, metadata)
+│   └── page.tsx                      # Auth screen (login/register) & role-based home hub
 ├── lib/
-│   └── supabase.ts
-│
-├── public/
-│
-├── package.json
-├── tsconfig.json
-├── next.config.ts
-├── postcss.config.mjs
-└── README.md
-</pre>
+│   └── supabase.ts                   # Supabase browser client initialization
+├── eslint.config.mjs                 # ESLint 9 flat config (next/core-web-vitals + typescript)
+├── next.config.ts                    # Next.js configuration
+├── package.json                      # Dependencies & npm scripts
+├── postcss.config.mjs                # PostCSS config (@tailwindcss/postcss)
+├── tsconfig.json                     # TypeScript 5 configuration
+└── README.md                         # Project documentation
+```
 
 ---
 
-## ⚙️ Kurulum
+## 🚀 Getting Started · Kurulum ve Çalıştırma
 
-### 1. Repoyu Klonla
+### 1. Clone the Repository · Repoyu Klonla
 
-    git clone https://github.com/yorukokan/ipo-finance-tracker.git
+```bash
+git clone https://github.com/yorukokan/ipo-finance-tracker.git
+cd ipo-finance-tracker
+```
 
-### 2. Proje Klasörüne Gir
+### 2. Install Dependencies · Bağımlılıkları Yükle
 
-    cd ipo-finance-tracker
+```bash
+npm install
+```
 
-### 3. Bağımlılıkları Yükle
+### 3. Configure Environment Variables · Ortam Değişkenlerini Tanımla
 
-    npm install
+Create a `.env.local` file in the project root with your Supabase credentials (`lib/supabase.ts` validates both variables at startup):
 
-### 4. Environment Değişkenlerini Tanımla
+```env
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
 
-Proje kök dizininde `.env.local` dosyası oluştur:
+| Variable | Description (EN) | Açıklama (TR) |
+|---|---|---|
+| `NEXT_PUBLIC_SUPABASE_URL` | Your Supabase project URL | Supabase proje URL'si |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Your Supabase public anon key | Supabase public/anon anahtarı |
 
-    NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
-    NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+> **Note / Not:** Make sure your Supabase project has the `profiles`, `accounts`, `offerings`, `investments`, `cash_transactions`, and `documents` tables along with the `documents` storage bucket and appropriate Row Level Security (RLS) policies configured.
 
-Supabase proje bilgilerini kendi Supabase projen üzerinden doldur.
+### 4. Run & Build Commands · Çalıştırma ve Derleme Komutları
 
-### 5. Development Sunucusunu Başlat
+```bash
+# Development server (http://localhost:3000)
+npm run dev
 
-    npm run dev
+# Production build
+npm run build
 
-Ardından uygulamayı aşağıdaki adresten aç:
+# Start production server
+npm run start
 
-    http://localhost:3000
-
----
-
-## 🔑 Environment Variables
-
-| Değişken | Açıklama |
-|---|---|
-| `NEXT_PUBLIC_SUPABASE_URL` | Supabase proje URL'si |
-| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase public/anon key |
-
-> ⚠️ Gerçek `.env.local` dosyanı GitHub'a yüklememeye dikkat et.
-
----
-
-## 📊 Uygulama Modülleri
-
-### 🏠 Genel Bakış
-
-Yönetici tarafında sistemin genel finansal durumunun izlenmesini sağlar.
-
-### 👥 Kullanıcı Yönetimi
-
-Kullanıcıların sistem içerisindeki rollerinin ve ilişkili yatırım bilgilerinin yönetilmesini sağlar.
-
-### 🏦 Yatırım Hesapları
-
-Farklı banka / yatırım hesaplarının sistem içerisinde tutulmasını sağlar.
-
-### 📋 Başvuru Yönetimi
-
-Halka arz başvurularının kullanıcı bazında takip edilmesini sağlar.
-
-### 📈 Yatırım Tablosu
-
-Yatırımların merkezi bir tabloda görüntülenmesini sağlar.
-
-### 💸 Nakit Yönetimi
-
-Kullanıcılar ve yatırımlar arasındaki para hareketlerinin takip edilmesini sağlar.
-
-### 📊 Halka Arz Özetleri
-
-Halka arz bazında yatırım ve finansal sonuçların özetlenmesini sağlar.
-
----
-
-## 🔄 Finansal İşlem Mantığı
-
-Sistem içerisinde temel yatırım süreci aşağıdaki şekilde ilerler:
-
-<pre>
-Halka Arz
-   │
-   ▼
-Başvuru
-   │
-   ▼
-Tahsis Edilen Lot
-   │
-   ▼
-Alış / Maliyet
-   │
-   ▼
-Portföy
-   │
-   ▼
-Satış
-   │
-   ▼
-Satış Tutarı
-   │
-   ├──────────────► Kâr / Zarar
-   │
-   ├──────────────► Kullanıcı Payı
-   │
-   └──────────────► Geri Ödeme / Kalan Nakit
-</pre>
-
----
-
-## 🧮 Finansal Takip
-
-Yatırım bazında aşağıdaki değerler takip edilebilir:
-
-| Finansal Veri | Açıklama |
-|---|---|
-| Lot | Alınan / tahsis edilen hisse adedi |
-| Maliyet | Yatırım için kullanılan toplam tutar |
-| Alış Tutarı | Gerçekleşen alış miktarı |
-| Satış Tutarı | Gerçekleşen satış miktarı |
-| Kâr / Zarar | Alış ve satış arasındaki finansal sonuç |
-| Kâr Oranı | Yatırımın yüzde bazında sonucu |
-| Kullanıcı Payı | Kullanıcıya ait kâr oranı |
-| Geri Ödeme | Kullanıcıya aktarılması gereken tutar |
-| Kalan Nakit | İşlem sonrasında kalan tutar |
-
----
-
-## 🎯 Projenin Amacı
-
-Bu projenin temel amacı, birden fazla kullanıcı ve yatırım hesabının bulunduğu halka arz süreçlerinde manuel olarak tutulan finansal kayıtları merkezi bir web uygulamasına taşımaktır.
-
-Sistem sayesinde:
-
-- 📌 Veriler tek yerde tutulabilir.
-- 📊 Yatırımlar daha kolay takip edilebilir.
-- 💰 Nakit hareketleri kayıt altına alınabilir.
-- 📈 Kâr / zarar hesaplamaları izlenebilir.
-- 👤 Kullanıcı bazlı yatırım verileri ayrıştırılabilir.
-- 🛠️ Yönetici işlemleri merkezi bir panel üzerinden gerçekleştirilebilir.
-
----
-
-## 🔒 Güvenlik
-
-Projede kullanıcı yetkilendirmesi ve veri erişimi Supabase altyapısı üzerinden yönetilmektedir.
-
-Önemli güvenlik prensipleri:
-
-- Kullanıcı ve admin rollerinin ayrılması
-- Kullanıcıya özel veri erişimi
-- Supabase Authentication kullanımı
-- Hassas environment değişkenlerinin `.env.local` içerisinde tutulması
-- Secret bilgilerin repository içerisinde saklanmaması
-
-> Production ortamında Supabase Row Level Security (RLS) politikalarının doğru şekilde yapılandırılması ve düzenli olarak kontrol edilmesi önemlidir.
-
----
-
-## 🌐 Deployment
-
-Uygulama **Vercel** üzerinde deploy edilmiştir.
-
-### Production
-
-    https://arz-finans-takip.vercel.app/
-
-Deployment sürecinde temel olarak:
-
-<pre>
-GitHub Repository
-       │
-       ▼
-     Vercel
-       │
-       ├──► Build
-       │
-       ├──► Environment Variables
-       │
-       └──► Production Deployment
-</pre>
-
----
-
-## 📱 Responsive Tasarım
-
-Uygulama farklı ekran boyutlarında kullanılabilecek şekilde tasarlanmıştır.
-
-Desteklenen kullanım senaryoları:
-
-- 🖥️ Desktop
-- 💻 Laptop
-- 📱 Mobil
-- 📱 Tablet
-
----
-
-## 📌 Gelecekte Eklenebilecek Özellikler
-
-Projenin ilerleyen aşamalarında aşağıdaki özellikler eklenebilir:
-
-- [ ] 📊 Daha gelişmiş grafik ve dashboard
-- [ ] 📈 Portföy performans grafikleri
-- [ ] 📅 Tarih bazlı finansal raporlama
-- [ ] 📥 Excel / CSV dışa aktarma
-- [ ] 📄 PDF raporlama
-- [ ] 🔔 Bildirim sistemi
-- [ ] 📧 E-posta bildirimleri
-- [ ] 🔎 Gelişmiş filtreleme
-- [ ] 📊 Kullanıcı bazlı performans raporları
-- [ ] 📱 PWA desteği
-- [ ] 🌙 Gelişmiş dark mode
-- [ ] 🧾 İşlem geçmişi / audit log
-- [ ] 🔐 Daha kapsamlı rol ve yetki yönetimi
-
----
-
-## 🧠 Öğrenilen Teknolojiler
-
-Bu proje geliştirilirken aşağıdaki konularda pratik kazanılmıştır:
-
-- Next.js App Router
-- React
-- TypeScript
-- Tailwind CSS
-- Supabase
-- PostgreSQL
-- Authentication
-- Role-based access control
-- CRUD işlemleri
-- İlişkisel veritabanı tasarımı
-- Finansal veri modelleme
-- Server / Client Component ayrımı
-- Vercel deployment
-- Git / GitHub workflow
-
----
-
-## 🤝 Katkıda Bulunma
-
-Projeyi geliştirmek veya katkıda bulunmak isteyenler:
-
-1. Repository'yi fork'layabilir.
-2. Yeni bir branch oluşturabilir.
-3. Değişikliklerini gerçekleştirebilir.
-4. Commit oluşturabilir.
-5. Pull Request gönderebilir.
-
-Örnek branch:
-
-    git checkout -b feature/yeni-ozellik
-
-Commit:
-
-    git add .
-    git commit -m "Yeni özellik eklendi"
-
-Push:
-
-    git push origin feature/yeni-ozellik
-
----
-
-## 📄 Lisans
-
-Bu repository'nin lisans bilgileri için repository içerisinde bulunan lisans dosyasını inceleyebilirsiniz.
+# Run ESLint checks
+npm run lint
+```
 
 ---
 
 <div align="center">
 
-## 💻 Geliştirici
+<!-- Footer Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,45:059669,80:10B981,100:34D399&height=100&section=footer" width="100%" alt="Footer Banner" />
 
-### Okan Yörük
-
-Computer Engineering Student & Software Developer
-
-<br>
-
-<a href="https://github.com/yorukokan">
-  <img src="https://img.shields.io/badge/GitHub-yorukokan-181717?style=for-the-badge&logo=github" alt="GitHub">
-</a>
-
-<a href="https://www.linkedin.com/in/okanyoruk/">
-  <img src="https://img.shields.io/badge/LinkedIn-Okan_Yörük-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<br><br>
-
-⭐ Projeyi faydalı bulduysan repository'ye yıldız bırakmayı unutma!
+<sub>⚡ <b>Okan Yörük</b> · Full-Stack IPO Finance Tracker · <a href="https://github.com/yorukokan">github.com/yorukokan</a></sub>
 
 </div>
